@@ -2,7 +2,7 @@
  "fail_alerted": false,
  "fails": 0,
  "last_run_day": "2026-12-31",
- "morning_sent": "2026-12-30",
+ "morning_sent": "2026-12-31",
  "pending": [],
  "reminded": [
   "2026-12-29T15:00:00",
